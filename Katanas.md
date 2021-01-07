@@ -1,6 +1,6 @@
 Katanas are ninja-styled weapons with medium speed & damage. If you right-click and hold with a Katana, you will enter slash mode. Releasing right-click will teleport you forward, damaging all mobs in your path.
 
-There are a variety of *Slash* enchantments available for Katanas. These enchantments theme the slash of the Katana and offer special benefits/effects. Current Slash enchantments include *God Slash*, *Flame Slash*, and *Thunder Slash*.
+There are a variety of *Slash* enchantments available for Katanas. These enchantments theme the slash of the Katana and offer special benefits/effects. Current Slash enchantments include *Dragon Slash*, *Flame Slash*, *Vampire Slash*, and *Thunder Slash*.
 
 | Material  | Damage | Speed |
 | ------------- | ------------- | ------------- |
