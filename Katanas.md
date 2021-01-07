@@ -24,3 +24,5 @@ There are a variety of *Slash* enchantments available for Katanas. These enchant
 **Vampire Slash**: heals you for each mob hit
 
 **Thunder Slash**: summons thunderbolts to smite entities you hit
+
+*Note: tamed mobs are not included as entities hit, so these effects will not apply to them.*
