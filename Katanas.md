@@ -19,10 +19,10 @@ There are a variety of *Slash* enchantments available for Katanas. These enchant
 
 **Dragon Slash**: leaves a trail of Dragon Breath in your wake, which deals damage to any mobs that step inside it.
 
-**Flame Slash**: sets mobs on fire
+**Flame Slash**: sets mobs on fire.
 
-**Vampire Slash**: heals you for each mob hit
+**Vampire Slash**: heals you for a single heart for each mob hit.
 
-**Thunder Slash**: summons thunderbolts to smite entities you hit
+**Thunder Slash**: summons thunderbolts to smite entities you hit.
 
 *Note: tamed mobs are not included as entities hit, so these effects will not apply to them.*
